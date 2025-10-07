@@ -1,0 +1,2 @@
+# No additional requirements needed
+# Uses standard library and requests which is already in main requirements.txt
