@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlparse
 import time
 
-DOMAIN = "concnet.test"
+DOMAIN = "concnet.web"
 
 # ConcNet hosts file URL
 HOSTS_URL = "https://raw.githubusercontent.com/ConcNet/hosts/refs/heads/main/hosts"

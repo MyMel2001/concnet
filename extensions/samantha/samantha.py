@@ -5,7 +5,7 @@ import config
 # Initialize the OpenAI client with your API key
 client = OpenAI(base_url="https://ollama-api.nodemixaholic.com/v1", api_key="x")
 
-DOMAIN = "ai.nodemixaholic.com"
+DOMAIN = "samantha.ai"
 
 messages = []
 selected_model = "sparksammy/tinysam-l3.2-v2:latest"
