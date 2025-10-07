@@ -10,7 +10,7 @@ current
 .idea/
 
 # Ignore all instances of config.py in root
-config.py
+/config.py
 
 # Ignore video files
 *.mp4
