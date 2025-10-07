@@ -9,8 +9,8 @@ current
 # PyCharm metadata
 .idea/
 
-# Ignore all instances of config.py
-**/config.py
+# Ignore all instances of config.py in root
+config.py
 
 # Ignore video files
 *.mp4
